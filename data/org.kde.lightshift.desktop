@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=LightShift
+GenericName=Night Light Settings
+Comment=Full control over KDE's screen colour temperature schedule
+Icon=preferences-desktop-display-color
+Exec=lightshift
+Terminal=false
+Categories=Qt;KDE;Settings;DesktopSettings;
+Keywords=night;light;colour;color;temperature;blue;flux;redshift;gamma;
+StartupNotify=true

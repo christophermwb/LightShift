@@ -1,0 +1,19 @@
+[project]
+name = "lightshift"
+version = "0.1.0"
+description = "Full control over KDE Plasma's Night Light schedule on Wayland"
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.6"]
+
+[project.scripts]
+lightshift = "lightshift.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["lightshift"]
+
+[tool.setuptools.package-data]
+lightshift = ["qml/*.qml"]
