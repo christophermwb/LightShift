@@ -3,6 +3,8 @@ name = "lightshift"
 version = "0.1.0"
 description = "Full control over KDE Plasma's Night Light schedule on Wayland"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = ["PySide6>=6.6"]
 
 [project.scripts]

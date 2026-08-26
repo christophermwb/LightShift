@@ -130,6 +130,14 @@ docs/
   FINDINGS.md  how the platform actually behaves, and how that was verified
 ```
 
+## Licence
+
+MIT — see [LICENSE](LICENSE). Use it, change it, ship it; just keep the
+copyright notice attached.
+
+PySide6 and Kirigami are used under their LGPL terms and are not redistributed
+here: LightShift imports them at runtime from your distribution's packages.
+
 ## Status
 
 Written and tested against Plasma 6.7.4 / KWin 6.7.4 / Qt 6.11.2 on CachyOS.
